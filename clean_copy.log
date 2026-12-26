@@ -1,0 +1,11 @@
+X=100000000 odd_powerful=7857
+pairs=14388048 coprime_triples_with_room_for_4th=1880 quads=0
+largest_coprime_triple a=88491649 d=3764376 terms=88491649,92256025,96020401
+X=2000000 powerful=2888 odd_powerful=1088
+coprime_triples_with_room_for_4th=394 coprime_quads=0 []
+noncoprime_quads=977 (control: >0 expected, e.g. 36,72,108,144)
+PASS
+
+real	0m27.895s
+user	0m2.882s
+sys	0m0.191s
